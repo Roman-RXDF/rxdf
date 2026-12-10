@@ -1,11 +1,11 @@
 ---
-title: Research
+title: Science Cases
 nav:
   order: 1
 ---
 
 # Roman eXtreme Deep Field
-The DePasquale lab is located in the [Department of Biomedical Engineering](https://www.bu.edu/eng/academics/departments-and-divisions/biomedical-engineering/) at Boston University. We develop mathematical models to understand how populations of neurons perform computations to produce behavior. Broadly we take two approaches. One is data-driven: we collaborate with experimental neuroscientists to develop tailored machine learning models of neural activity to identify the algorithms that drive behaviors such as decision-making or movement. Our second approach is theoretical: we construct and analyze artificial neural network models to understand how their structure gives rise to analogous computations and other functional features observed in biological neural circuits.
+The Roman eXtreme Deep Field (RXDF) is a Roman GAS program that has been awarded 386 hours of observing time in Cycle 1-2. A summary of the program can be fund here: [ RXDF Program Summary ] (https://arxiv.org/abs/2609.08145)
 
 {% include section.html %}
 
@@ -14,10 +14,11 @@ The DePasquale lab is located in the [Department of Biomedical Engineering](http
 {% capture text %}
 State inference and parameter learning for nonlinear stochastic dynamical systems is a core computation across neuroscience and engineering. We introduced the Zakai Equation Neural Operator (ZENO), which trains a neural operator against a physics-informed loss derived from the Zakai equation to approximate the unnormalized filtering distribution of a latent stochastic system. Used inside an expectation-maximization framework, ZENO performs both state inference and parameter learning, and we show that it recovers posterior distributions and stochastic dynamics in simulated double-well, Van der Pol, and Lorenz systems.
 
-Relevant preprint: [_ZENO: Nonlinear filtering with Zakai Equation Neural Operators_](https://arxiv.org/abs/2610.32926) \\
+<!-- Relevant preprint: [_ZENO: Nonlinear filtering with Zakai Equation Neural Operators_](https://arxiv.org/abs/2610.32926) \\
 [Prasad, A.](members/aadi-prasad.html), Flavell, S.W., DePasquale, B. (2026) \\
 arXiv
 {:.center}
+-->
 {% endcapture %}
 
 {%
