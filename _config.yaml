@@ -1,16 +1,16 @@
 # site properties and page defaults
-title: DePasquale Lab
-description: Artificial and Biological Intelligence Laboratory at Boston University
-logo: images/pone.0191527.g001.png
+title: RXDF
+description: Roman eXtreme Deep Field Campaign
+logo: images/roman_logo.png
 #header: images/background.jpg
 footer: images/pone.0191527.g001.png
 proofer: false
 
 # site social media and other links
 links:
-  #email: bddepasqh@bu.edu
-  #google-scholar: Brian DePasquale
-  github: depasquale-lab
+  #email: yanha@missouri.edu
+  #google-scholar: Haojing Yan
+  github: Roman-RXDF
   #twitter: YourLabHandle
   #instagram: YourLabHandle
   #youtube: YourLabChannel
